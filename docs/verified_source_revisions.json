@@ -1,0 +1,102 @@
+[
+  {
+    "path": "stage2/code/stage2_gripper_physics.py",
+    "sha256": "752e7b0a32d4bebef7f56f3c7154c56e7a1f64580a44af6ed427cb6c3b8e6d34",
+    "origin_operation": "OP005"
+  },
+  {
+    "path": "stage3/code/stage3_grasp.py",
+    "sha256": "87eb6ec2003f3e8667a5d25fdbabe9ff4268226b0299b81cecb6f756cc11638a",
+    "origin_operation": "OP006"
+  },
+  {
+    "path": "stage4/code/stage4_pick_place_recovery_d.py",
+    "sha256": "8e94a46c976c0a75b5b5990d5837d75de5504dcf03d2ce576fe5fc2779c25d77",
+    "origin_operation": "OP007D"
+  },
+  {
+    "path": "stage5/code/stage5_ai_camera_v2.py",
+    "sha256": "ded91a3dfac0a3b08279d626f2d55e873540c5bc43e6eb8104f38a6983af5288",
+    "origin_operation": "OP008A"
+  },
+  {
+    "path": "stage5/code/stage5_infer_image_v2.py",
+    "sha256": "65e667fc496a89633cceebb12f817f1dbd8755247538a80608b14a21ea069f66",
+    "origin_operation": "OP008A"
+  },
+  {
+    "path": "stage6/code/stage6_ai_pick_place.py",
+    "sha256": "4e325257f95aac15837c6c8c9da59da6db9d46ca7bfb3aff16de214b075c62aa",
+    "origin_operation": "OP009"
+  },
+  {
+    "path": "stage6/code/stage6_cube_core.py",
+    "sha256": "86e0950b8e2731a1f978bbf583fbdb6af620c95a000fdc3ebb049be813f3082a",
+    "origin_operation": "OP009"
+  },
+  {
+    "path": "stage6/code/stage6_cylinder_core.py",
+    "sha256": "84e4e7f73f92f74ef57985214bebb8fe0dd364d8a1a17e9f9c365637b8a96397",
+    "origin_operation": "OP009"
+  },
+  {
+    "path": "stage7/code/stage7_reliability.py",
+    "sha256": "a8f8064f3cc3157abb1950c76c1298f884bf2bdaa76cd0a96afe53bb6586b9fc",
+    "origin_operation": "OP010"
+  },
+  {
+    "path": "stage7/code/stage7_cube_core.py",
+    "sha256": "d99d1bcb54e2f3cb1a5953bd8211eeb7d210fe3ec6fba7d7a469a541729be88b",
+    "origin_operation": "OP010"
+  },
+  {
+    "path": "stage7/code/stage7_cylinder_core.py",
+    "sha256": "dd2ef6bf33ac590c99e8e2442bec91072b56d43b6b555f37a679e88e8f4da9e6",
+    "origin_operation": "OP010"
+  },
+  {
+    "path": "stage5sphere/code/sphere_threeclass_ai.py",
+    "sha256": "5b6b93dd647f96a78838cb75891f46943aad61b3d78200883ca6f96a697396b7",
+    "origin_operation": "OP010S"
+  },
+  {
+    "path": "stage_sphere_grasp/code/sphere_grasp_lift_op011s_r1.py",
+    "sha256": "8e33fddfd74d078d57e0c394673637cef99f4264da6490901ebee9390013b8e0",
+    "origin_operation": "OP011S_R1"
+  },
+  {
+    "path": "stage_sphere_transport/code/sphere_pick_place_op012s_r1.py",
+    "sha256": "ad20bb8a14dac52f0c404a4af2d2a3ced199f93ae1bc9eb3d4b80285f73c3756",
+    "origin_operation": "OP012S_R1"
+  },
+  {
+    "path": "stage_sphere_ai_r1/code/op013s_cube_core.py",
+    "sha256": "f583eeb5ab8b2f78f36fcd3034d17d3102173734f0f849007485b769dfb6431b",
+    "origin_operation": "OP013S_R1"
+  },
+  {
+    "path": "stage_sphere_ai_r1/code/op013s_cylinder_core.py",
+    "sha256": "e660d11e7837c3d30075f54701d6605b7e59eeb1a0e811296ac1abc9e22cd972",
+    "origin_operation": "OP013S_R1"
+  },
+  {
+    "path": "stage_sphere_ai_r1/code/op013s_infer.py",
+    "sha256": "d3c642d672c5fe65fd8a64f242a7c5f38593c6c69fbeea5ede68d093bdc7673e",
+    "origin_operation": "OP013S_R1"
+  },
+  {
+    "path": "stage_sphere_ai_r1/code/op013s_r1_driver.py",
+    "sha256": "4b124a2cad2ceed7b36da717be54c2b17f248df25d64cf77f021f41287130b21",
+    "origin_operation": "OP013S_R1"
+  },
+  {
+    "path": "stage_sphere_ai_r1/code/op013s_r1_retrain.py",
+    "sha256": "afd4c168b7cd227babca12f00d620cd089586ae2e394386e9e4686449dec743d",
+    "origin_operation": "OP013S_R1"
+  },
+  {
+    "path": "stage_sphere_ai_r1/code/op013s_sphere_core.py",
+    "sha256": "15df3e3a0dd386ec5475253a58dd05780e6bd31b680d698179d65ddb1c53d8f4",
+    "origin_operation": "OP013S_R1"
+  }
+]

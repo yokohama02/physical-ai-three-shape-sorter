@@ -1,0 +1,11 @@
+{
+  "python": "3.13.2",
+  "official_panda_model_git_revision": "370c439",
+  "mujoco": "3.14.0",
+  "numpy": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "joblib": "1.4.2",
+  "Pillow": "11.1.0",
+  "imageio": "2.38.2",
+  "imageio-ffmpeg": "0.8.1"
+}
