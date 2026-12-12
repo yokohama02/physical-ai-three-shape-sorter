@@ -1,0 +1,56 @@
+{
+  "operation": "OP015",
+  "simulation_only": true,
+  "successful_operations": "OP004, OP005, OP006, OP007D, OP008A, OP009, OP010, OP010S, OP011S-R1, OP012S-R1, OP013S-R1",
+  "official_panda_revision": "370c439",
+  "model_sha256": {
+    "final_three_class": "9c6a4c582fa35705e525c6deed7e8caf228c79ef623c012c8b8a3e30d7d17ad8",
+    "previous_three_class": "2f2910ebaf269dab858a9314b1bdb2602b74b5d63f742aa55f3a31611dca8637",
+    "previous_two_class": "080d93315b302b90813dcf059edfac9d33bd904d37c87d01795a3bd2e2920d05"
+  },
+  "ai_training": {
+    "method": "3-class SVM image-only; same-color cube/cylinder/sphere",
+    "train_count": 480,
+    "validation_count": 120,
+    "heldout_count": 180,
+    "validation_accuracy": 1.0,
+    "heldout_accuracy": 1.0,
+    "class_recall_validation": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "class_recall_heldout": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "previous_live_image_regression": "3/3 PASS"
+  },
+  "final_sort": {
+    "cube": {
+      "ai_class": "cube",
+      "ai_confidence": 0.9984209,
+      "place_xy_error_mm": 0.8633,
+      "result": "PASS"
+    },
+    "cylinder": {
+      "ai_class": "cylinder",
+      "ai_confidence": 0.9997447,
+      "place_xy_error_mm": 5.2384,
+      "result": "PASS"
+    },
+    "sphere": {
+      "ai_class": "sphere",
+      "ai_confidence": 0.9958711,
+      "place_xy_error_mm": 0.1359,
+      "result": "PASS"
+    }
+  },
+  "repeatability": "Fixed-condition cube 5/5 and cylinder 5/5 (Stage7)",
+  "limitations": "Sphere final AI integrated physical sort tested once; varied light, geometry and physical robot not validated.",
+  "optional": [
+    "Final OP014 MP4 was also available in local Downloads"
+  ],
+  "public_data_policy": "No raw logs/images, user home paths, or source machine directory names in GitHub package."
+}
